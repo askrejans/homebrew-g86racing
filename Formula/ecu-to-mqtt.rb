@@ -1,7 +1,7 @@
 class EcuToMqtt < Formula
   desc "Read-only ECU telemetry gateway: Speeduino, MegaSquirt, CAN to MQTT and HTTP"
   homepage "https://github.com/askrejans/ecu-to-mqtt"
-  version "0.7.3"
+  version "0.8.3"
   license "GPL-3.0-only"
 
   # Tarballs are published to g86racing.com by
@@ -10,11 +10,11 @@ class EcuToMqtt < Formula
   on_macos do
     on_arm do
       url "https://g86racing.com/packages/mac/ecu-to-mqtt_#{version}_macos-arm64.tar.gz"
-      sha256 "0d55f741715651de7ef6ac7a1fd5ecfd20b246a6bc0b52919429f32fedd32de9"
+      sha256 "8dac39183a592faef79910f4ab983914179ff4374820757174e40491b9dfca19"
     end
     on_intel do
       url "https://g86racing.com/packages/mac/ecu-to-mqtt_#{version}_macos-x86_64.tar.gz"
-      sha256 "f7ec2b89d9a1fa2dc9e0253399bf8ad08c90c1e95c81ff5eaa916443548799e4"
+      sha256 "0bddb8e4caa1844ad6abcf83386564f6f8cc6c8f05cefdd6729922a000eeab6a"
     end
   end
 

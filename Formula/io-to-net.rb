@@ -1,7 +1,7 @@
 class IoToNet < Formula
   desc "Transparent bridge from serial, CAN, I2C, GPIO and BLE to TCP, TLS and WebSocket"
   homepage "https://github.com/askrejans/io-to-net"
-  version "0.2.0"
+  version "0.2.3"
   license "GPL-3.0-only"
 
   # Tarballs are published to g86racing.com by
@@ -10,11 +10,11 @@ class IoToNet < Formula
   on_macos do
     on_arm do
       url "https://g86racing.com/packages/mac/io-to-net_#{version}_macos-arm64.tar.gz"
-      sha256 "4b922d900c50d95d2c4c95fdd1f0faa78e0bc4dbb3b7df44c2f6707b277f0285"
+      sha256 "20879f0586f59d304dc5901a384f5087523367a1942c3fe86fd34fb8b27dbfb0"
     end
     on_intel do
       url "https://g86racing.com/packages/mac/io-to-net_#{version}_macos-x86_64.tar.gz"
-      sha256 "ef5328ad0f36e27503aa56c58320a4a4a9f9724af8ad54360ad858e1124f12ef"
+      sha256 "6be50936fee3f7ac4264980d97bbfb3b51e096cb314239548ab31674cb93ed85"
     end
   end
 

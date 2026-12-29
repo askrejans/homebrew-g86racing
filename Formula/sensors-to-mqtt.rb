@@ -1,7 +1,7 @@
 class SensorsToMqtt < Formula
   desc "Sensors (I2C, GPIO, serial, TCP bridge) to MQTT, HTTP and a web dashboard"
   homepage "https://github.com/askrejans/sensors-to-mqtt"
-  version "0.6.0"
+  version "0.7.3"
   license "GPL-3.0-only"
 
   # Tarballs are published to g86racing.com by
@@ -10,11 +10,11 @@ class SensorsToMqtt < Formula
   on_macos do
     on_arm do
       url "https://g86racing.com/packages/mac/sensors-to-mqtt_#{version}_macos-arm64.tar.gz"
-      sha256 "5c4fb6aa7b804a90bc3b6a729228025ca932b7d5967a6fde10abb43a4cf6fc87"
+      sha256 "567d0f9c10efbd0776935582a1a3d9223b0866abac81a214add78c1a3bde87da"
     end
     on_intel do
       url "https://g86racing.com/packages/mac/sensors-to-mqtt_#{version}_macos-x86_64.tar.gz"
-      sha256 "19899accbc7b36080d19533519bd41adfebff054a696abcd6bfc24e1c167cc88"
+      sha256 "89091f9bbc51520d74289f3a3b4c6f5001cecf33ba60611329bd7ecf3cc08443"
     end
   end
 
